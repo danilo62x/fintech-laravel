@@ -202,7 +202,7 @@
                             colors: ['#465fff'],
                             series: [{ name: this.$t('dashboard.netWorth'), data: s.map(p => p.value) }],
                             xaxis: { type: 'datetime', categories: s.map(p => p.date), labels: { format: this.period === 'year' ? 'MMM' : 'dd/MM' } },
-                            yaxis: { labels: { formatter: v => $store.ui ? finHelpers.formatCompact(v) : v } },
+                            yaxis: { labels: { formatter: v => this.$store.ui ? finHelpers.formatCompact(v) : v } },
                             fill: { type: 'gradient', gradient: { opacityFrom: 0.4, opacityTo: 0.05 } },
                             tooltip: { ...base.tooltip, y: { formatter: v => finHelpers.formatCurrency(v, 'BRL') } },
                         });
