@@ -6,8 +6,6 @@
 
 Front end de banco digital feito com Laravel 11, Blade, Alpine.js e Tailwind CSS v4. Ele junta um site de marketing do produto com uma área bancária autenticada: saldos das contas, cartões com limites e faturas, extrato de transações com filtros, fluxo de transferência com favorecidos, carteira de investimentos e configurações. Todos os números vêm de `app/Support/FinData.php`, então não há banco de dados para instalar e tudo roda a partir de um clone limpo.
 
-Demonstração ao vivo: https://template.dev.br/preview/fintech-laravel/
-
 ## Páginas incluídas
 
 15 rotas, definidas em `routes/web.php`:
@@ -97,11 +95,14 @@ Três idiomas em `resources/js/locales/`: inglês, espanhol e português do Bras
 
 ## O mesmo sistema em outras stacks
 
-O mesmo banco digital existe em cinco stacks, todas com as mesmas telas e a mesma identidade visual. Esta versão em Laravel é a gratuita; as versões React, Vue 3, Angular e HTML estático são pagas, em https://template.dev.br
+Este template também existe em outras 4 tecnologias, com as mesmas telas e a mesma identidade visual. Todas são gratuitas:
 
-## Apoie o projeto
+- React 19: https://github.com/danilo62x/fintech-react
+- Vue 3: https://github.com/danilo62x/fintech-vue3
+- Angular 19: https://github.com/danilo62x/fintech-angular
+- HTML estático: https://github.com/danilo62x/fintech-html
 
-Este template é gratuito e licenciado sob MIT. Se ele te poupar tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=fintech-laravel
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
